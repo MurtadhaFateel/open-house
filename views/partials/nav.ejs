@@ -1,7 +1,9 @@
 <nav>
     <a href="/" class="brand">Open House</a>
+    <a href="/listings/new">Add Listing</a>
     <div class="nav-links">
         <% if (user) { %>
+            <a href='/listings'>Listings</a>
             <p><a href="/dashboard">View Dashboard</a></p>
             <form action="/auth/signout?_method=DELETE" method="POST">
                 <button type="submit">Sign Out</button>
